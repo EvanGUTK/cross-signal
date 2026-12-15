@@ -1,0 +1,12 @@
+/.vs/
+/Binaries/
+/Content/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+*.sln
+*.user
+.env*
+!.env.example
+AGENTS.local.md
+.DS_Store

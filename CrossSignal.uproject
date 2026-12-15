@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "A first-person arena shooter built around aim lock and enemy outlines.",
+  "Modules": [
+    { "Name": "CrossSignal", "Type": "Runtime", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "ModelContextProtocol", "Enabled": true, "TargetAllowList": ["Editor"] }
+  ]
+}
